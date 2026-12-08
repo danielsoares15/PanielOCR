@@ -49,3 +49,11 @@ painel/
 ```
 
 Variável de ambiente `ACERVO_ROOT` sobrescreve o caminho do acervo (default `../doc`).
+
+## Aviso Legal (Disclaimer)
+
+Este projeto é disponibilizado **exclusivamente para fins educacionais, de estudo e demonstração técnica**.
+
+- **Dados pessoais e privacidade:** este repositório **não contém** dados reais de clientes, documentos ou bancos de dados preenchidos. Ao utilizar o sistema com documentos reais, o operador é integralmente responsável pela guarda, segurança e conformidade com a legislação aplicável (incluindo a LGPD — Lei nº 13.709/2018).
+- **OCR e Análise de Crédito:** os dados extraídos automaticamente pelo OCR (`scraper.py`) e a pontuação gerada pelo motor de crédito (`credito.py`) são **meramente auxiliares** e sujeitos a falhas de leitura ou interpretação, **não substituindo** a conferência humana, auditoria documental ou decisão formal de crédito.
+- **Isenção de responsabilidade:** os autores e mantenedores não se responsabilizam por perdas financeiras, decisões comerciais ou qualquer uso indevido decorrente da utilização deste software.

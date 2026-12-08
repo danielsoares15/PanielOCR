@@ -1,0 +1,20 @@
+# Banco de dados local e backups (contem dados sensiveis de clientes)
+*.db
+*.db-journal
+*.db-wal
+*.bk
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
